@@ -46,7 +46,9 @@ The data is stored locally and remains available even after restarting the appli
 
 ---
 
-## Screenshots
+## Screenshots!
+[WhatsApp Image 2026-03-04 at 17 53 19](https://github.com/user-attachments/assets/b02dacdc-7db7-419c-9800-c5fd098f02d4)
+
 
 g)
 
